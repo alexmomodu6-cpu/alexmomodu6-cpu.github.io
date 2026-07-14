@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex's Photo Gallery</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  h1 {
+    margin-bottom: 30px;
+  }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+  }
+  .photo {
+    background: #222;
+    border-radius: 10px;
+    padding: 10px;
+  }
+  .photo img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  .photo a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #2d7dff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Alex's Photo Gallery</h1>
+
+<div class="gallery">
+
+  <div class="photo">
+    <img src="https://i.ibb.co/r2J9zp7d/a39b2da0-74b3-11f1-9b8d-c9843d8ca13d.png" alt="Photo 1">
+    <br>
+    <a href="https://i.ibb.co/r2J9zp7d/a39b2da0-74b3-11f1-9b8d-c9843d8ca13d.png" download>Download</a>
+  </div>
+
+  <div class="photo">
+    <img src="https://i.ibb.co/rft9mvr1/1777846189956.png" alt="Photo 2">
+    <br>
+    <a href="https://i.ibb.co/rft9mvr1/1777846189956.png" download>Download</a>
+  </div>
+
+  <div class="photo">
+    <img src="https://i.ibb.co/4nF9ByF4/file-000000004a8071f48f11c3b7d24a09eb.png" alt="Photo 3">
+    <br>
+    <a href="https://i.ibb.co/4nF9ByF4/file-000000004a8071f48f11c3b7d24a09eb.png" download>Download</a>
+  </div>
+
+  <div class="photo">
+    <img src="https://i.ibb.co/DHjN45f0/1780244661288-1.jpg" alt="Photo 4">
+    <br>
+    <a href="https://i.ibb.co/DHjN45f0/1780244661288-1.jpg" download>Download</a>
+  </div>
+
+</div>
+
+</body>
+</html>
